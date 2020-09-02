@@ -57,5 +57,5 @@ Trade Table 3/10
 6: Trade inspector slow balls deal, add 1d4+1 weeks to deal
 
 
-#Notes#
+# Notes
 Home of the Spundies - we've started creating a buzz about them here

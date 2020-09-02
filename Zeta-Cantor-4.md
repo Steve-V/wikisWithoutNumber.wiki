@@ -55,3 +55,7 @@ Trade Table 3/10
 4: Local monopolists arrange for 1d4x10% of to be destroyed
 5: Local cultural minister disapproves of goods and orders 1d6x10% of goods to be destroyed
 6: Trade inspector slow balls deal, add 1d4+1 weeks to deal
+
+
+#Notes#
+Home of the Spundies - we've started creating a buzz about them here
